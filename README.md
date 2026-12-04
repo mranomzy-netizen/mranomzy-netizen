@@ -1,6 +1,6 @@
 # Hi, I'm Anomzy 👋
 
-AI-assisted developer focused on Python, automation, AI agents, algorithms, and coding bounties.
+AI-assisted developer |Python |Automation |AI Agents |Algorithms | Open source Bounties.
 
 ## Featured Projects
 
