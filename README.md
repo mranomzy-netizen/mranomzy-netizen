@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bounty Portfolio
 
-<!--
-**mranomzy-netizen/mranomzy-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Nonogram Solver
+Reward: $150 USDC bounty opportunity
+Tech: JavaScript, Algorithms
 
-Here are some ideas to get you started:
+Link:
+https://github.com/mranomzy-netizen/nonogram-solver-entry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Office Joke Challenge
+Reward: $5 USDC
+
+Link:
+...
+
+## Lessons Learned
+- Working with AI agents
+- Rapid prototyping
+- Automated testing
